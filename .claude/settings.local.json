@@ -1,0 +1,13 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(mkdir:*)",
+      "Bash(pnpm exec tsx:*)",
+      "Bash(cat:*)",
+      "Bash(output/The_Arabs-Eugene_L_Rogan/temp_combined.md)",
+      "Bash(python3:*)"
+    ],
+    "deny": [],
+    "ask": []
+  }
+}

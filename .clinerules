@@ -1,0 +1,23 @@
+# Cline Rules for Book Skills Project
+
+## Skills Directory
+
+When executing agent tasks related to book processing, condensing, or conversion:
+- Always check the `sklls/` directory for available skills and workflows
+- Skills are located in `/sklls/` (not `.claude/skills/`)
+- Each skill file is a markdown document with detailed instructions
+
+## Available Skills
+
+See `sklls/index.md` for a complete list of available skills and their purposes.
+
+## Project Structure
+
+- `sklls/` - Contains skill definitions and workflows
+- `books/` - Input directory for book files
+- `output/` - Output directory for processed books
+- `test-chapters/` - Test data for development
+
+## When to Use Skills
+
+Before starting book-related tasks, consult the skills directory to see if there's an existing workflow that matches the task requirements.
